@@ -8,19 +8,19 @@ First, clone the repo locally
 
 https://github.com/Brit200313/alliance
 
-   $ git pull origin master
-   $ bundle install 
-   $ rake db:create
-   $ rake db:migrate
+    $ git pull origin master
+    $ bundle install 
+    $ rake db:create
+    $ rake db:migrate
 Checkout a new feature branch
 
-   $ git checkout -b my-new-feature
+    $ git checkout -b my-new-feature
 Make your code changes (commit early and often)
 
-   $ git status
-   $ git add <your files>
-   $ git commit -m 'helpful commit explanation' 
-   $ git push 
+    $ git status
+    $ git add <your files>
+    $ git commit -m 'helpful commit explanation' 
+    $ git push 
 
 When the feature is complete, submit a pull request from the feature branch of the repo to Master. Please include lots of information and a link to the issue you could be looking to solve. 
 
