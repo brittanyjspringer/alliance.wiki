@@ -6,7 +6,7 @@ Once you have those environment variables, click the **Deploy** button below:
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/Brit200313/alliance)
 
-Choose a **name** for your app (your-non-profit-name-alliance has a nice ring to it). Once your copy of alliance is successfully deployed, on the [Heroku](www.heroku.com) dashboard, click on your new app, select **Settings** and then **Reveal Config Vars**. 
+Choose a **Name** for your app (your-non-profit-name-alliance has a nice ring to it). Once your copy of alliance is successfully deployed, on the [Heroku](www.heroku.com) dashboard, click on your new app, select **Settings** and then **Reveal Config Vars**. 
 
 Enter in the following keys and their values: 
 
