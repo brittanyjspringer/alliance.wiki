@@ -21,8 +21,14 @@ Enter in the following keys and their values:
 and save. 
 
 You now have a running copy of alliance. You can access your app at name.herokuapp.com.
-***
-Continue getting setup by signing in to the app with the admin credentials, navigating to **/admin**, clicking on **Users** and adding in your coaches. 
+
+Visit your app and sign in with the following credentials: 
+
+admin@alliance.org
+helloworld
+
+Once signed in, click on **Edit** on the left toolbar and change the admin's information to be your own. 
+Then, navigate to the **/admin**, click on **Users** and start adding in your coaches. 
 
 
 
