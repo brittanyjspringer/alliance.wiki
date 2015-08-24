@@ -25,6 +25,7 @@ You now have a running copy of alliance. You can access your app at name.herokua
 Visit your app and sign in with the following credentials: 
 
 admin@alliance.org
+
 helloworld
 
 Once signed in, click on **Edit** on the left toolbar and change the admin's information to be your own. 
